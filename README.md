@@ -1,8 +1,8 @@
-# KoreAgent Next
+# Self-Evolution AI Agent Harness
 
 ## 1. 项目简介
 
-KoreAgent Next 是一个本地 Agent Host。它负责把模型调用、工具执行、用户审批、进度事件和持久化组合成可观察的 Run。核心目标是让需要多个工具步骤的任务可以限额执行、审阅副作用，并在中断后继续处理。Host 可独立使用，也提供 React/Electron 客户端。
+Self-Evolution AI Agent Harness 是一个本地 Agent Host。它负责把模型调用、工具执行、用户审批、进度事件和持久化组合成可观察的 Run。核心目标是让需要多个工具步骤的任务可以限额执行、审阅副作用，并在中断后继续处理。Host 可独立使用，也提供 React/Electron 客户端。
 
 ## 2. 系统架构
 
