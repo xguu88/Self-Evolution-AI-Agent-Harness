@@ -1,0 +1,9 @@
+name: koreagent-next-py312
+channels:
+  - defaults
+dependencies:
+  - python=3.12
+  - pip
+  - pip:
+      # Resolved relative to this file. Backend dependencies come from pyproject.toml.
+      - -e ./backend

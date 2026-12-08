@@ -1,0 +1,23 @@
+services:
+  koreagent:
+    build: .
+    ports:
+      - "127.0.0.1:8765:8765"
+    environment:
+      KORENEXT_PROVIDER: ${KORENEXT_PROVIDER:-openai}
+      KORENEXT_MODEL: ${KORENEXT_MODEL:-gpt-4.1-mini}
+      KORENEXT_API_KEY: ${KORENEXT_API_KEY:-}
+      KORENEXT_BASE_URL: ${KORENEXT_BASE_URL:-https://api.openai.com/v1}
+      KORENEXT_MEMORY_EMBEDDING_MODEL: ${KORENEXT_MEMORY_EMBEDDING_MODEL:-}
+      KORENEXT_MEMORY_EMBEDDING_BASE_URL: ${KORENEXT_MEMORY_EMBEDDING_BASE_URL:-https://api.openai.com/v1}
+      KORENEXT_MEMORY_EMBEDDING_API_KEY: ${KORENEXT_MEMORY_EMBEDDING_API_KEY:-}
+    volumes:
+      - koreagent_data:/var/lib/koreagent/data
+      - koreagent_workspace:/var/lib/koreagent/workspace
+      - koreagent_skills:/var/lib/koreagent/skills
+    restart: unless-stopped
+
+volumes:
+  koreagent_data:
+  koreagent_workspace:
+  koreagent_skills:
